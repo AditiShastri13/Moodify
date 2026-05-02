@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your detected mood is:"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tvMoodResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Happy"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:textColor="#6200EE"/>
+
+    <Button
+        android:id="@+id/btnGoToMusic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Get Music Recommendations"
+        android:layout_marginTop="40dp"
+        android:padding="12dp"/>
+
+</LinearLayout>
